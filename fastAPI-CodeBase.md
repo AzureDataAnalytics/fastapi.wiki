@@ -25,9 +25,16 @@ Click on Continue
 7. SQLlite Database Configuration 
 <img width="512" alt="image" src="https://github.com/user-attachments/assets/928a0032-df13-4645-8363-d7fbc9874ddb" />
 
-S DB is populated with records
+SQL DB is populated with some records
 <img width="1120" alt="image" src="https://github.com/user-attachments/assets/fd09b23b-c738-4550-b843-19751b088616" />
 Install VScode extension 
+
+8. Test API to see it's working 
+<img width="716" alt="image" src="https://github.com/user-attachments/assets/4dfdf018-383b-4ec5-8980-e7a5df6fcdf7" />
+
+9. Final Check with PostMAN 
+<img width="883" alt="image" src="https://github.com/user-attachments/assets/65ed64a0-ae2b-4944-88f9-01fee75badec" />
+
 
 
 
