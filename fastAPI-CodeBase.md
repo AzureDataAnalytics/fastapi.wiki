@@ -1,7 +1,33 @@
 Welcome to the fastapi wiki!
 
-Commands Executed 
-`python -m venv venv`
-`source venv/bin/activate`
-`pip install -r requirements.txt`
-`uvicorn main:app --reload`
+How to run fastAPI Script 
+* python -m venv venv
+* source venv/bin/activate
+<img width="572" alt="image" src="https://github.com/user-attachments/assets/5a6961e5-5cfb-43b0-9fe4-23a8ab73151a" />
+
+* pip install -r requirements.txt
+<img width="978" alt="image" src="https://github.com/user-attachments/assets/844d09c2-ccaa-433d-be71-eafabdc18634" />
+
+* uvicorn main:app --reload
+Make sure to click on Making the URL "Public"
+<img width="394" alt="image" src="https://github.com/user-attachments/assets/8b3c3c3d-487e-4d53-ae8f-0c010efea272" />
+
+Locate URL using a Forwarded Address
+<img width="1313" alt="image" src="https://github.com/user-attachments/assets/7777ca1e-fe8d-4db3-a1ea-7116f1a3fe3b" />
+
+Navigate to your own URL like https://probable-eureka-p6966xgxrw9h995-8000.app.github.dev/
+<img width="461" alt="image" src="https://github.com/user-attachments/assets/b420985f-2cfc-486a-8218-29dc1846ad49" />
+Click on Continue
+
+To see Swagger documentation add docs at the end of URL like https://probable-eureka-p6966xgxrw9h995-8000.app.github.dev/docs
+<img width="418" alt="image" src="https://github.com/user-attachments/assets/86f830fa-93f9-48f8-bf91-750737f5fd0c" />
+
+
+
+
+
+
+
+
+
+
