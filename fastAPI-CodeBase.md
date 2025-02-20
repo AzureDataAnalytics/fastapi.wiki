@@ -22,6 +22,13 @@ Click on Continue
 6. To see Swagger documentation add docs at the end of URL like https://probable-eureka-p6966xgxrw9h995-8000.app.github.dev/docs
 <img width="418" alt="image" src="https://github.com/user-attachments/assets/86f830fa-93f9-48f8-bf91-750737f5fd0c" />
 
+7. SQLlite Database Configuration 
+<img width="512" alt="image" src="https://github.com/user-attachments/assets/928a0032-df13-4645-8363-d7fbc9874ddb" />
+
+S DB is populated with records
+<img width="1120" alt="image" src="https://github.com/user-attachments/assets/fd09b23b-c738-4550-b843-19751b088616" />
+Install VScode extension 
+
 
 
 
