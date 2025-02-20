@@ -1,5 +1,3 @@
-Welcome to the fastapi wiki!
-
 1. How to run fastAPI Script 
 * python -m venv venv
 * source venv/bin/activate
